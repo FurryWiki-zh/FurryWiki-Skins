@@ -6,16 +6,12 @@ if (!function_exists('wfLoadSkin')) {
     }
 }
 
-$furwikiSkinsPath = "/www/wwwroot/mw-utils/FurryWiki-Skins";
-$furwikiSettingsPath = "/www/wwwroot/mw-utils/FurryWiki-Settings";
+$furrywikiSkinsPath = __DIR__;
 
-wfLoadSkin( 'Vector', "$furwikiSkinsPath/Vector/skin.json" );
-wfLoadSkin( 'Citizen', "$furwikiSkinsPath/Citizen/skin.json" );
-wfLoadSkin( 'Timeless', "$furwikiSkinsPath/Timeless/skin.json" );
+wfLoadSkin( 'Vector', "$furrywikiSkinsPath/Vector/skin.json" );
+wfLoadSkin( 'Citizen', "$furrywikiSkinsPath/Citizen/skin.json" );
+wfLoadSkin( 'Timeless', "$furrywikiSkinsPath/Timeless/skin.json" );
 
-$wgDefaultSkin = "Citizen";
-#$wgCitizenSearchDescriptionSource = "wikidata";
-$wgCitizenSearchGateway = 'mwActionApi';
+$wgDefaultSkin = 'citizen';
 $wgCitizenEnableCollapsibleSections = false;
 #$wgCitizenThemeColor = "#338c60";
-$wgCitizenMaxSearchResults = 6;

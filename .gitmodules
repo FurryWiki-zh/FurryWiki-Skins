@@ -1,11 +1,12 @@
 [submodule "Vector"]
 	path = Vector
 	url = https://github.com/wikimedia/mediawiki-skins-Vector.git
-	branch = REL1_43
+	branch = REL1_47
 [submodule "Timeless"]
 	path = Timeless
 	url = https://github.com/wikimedia/mediawiki-skins-Timeless.git
-	branch = REL1_43
+	branch = REL1_47
 [submodule "Citizen"]
 	path = Citizen
 	url = https://github.com/StarCitizenTools/mediawiki-skins-Citizen.git
+	branch = main
